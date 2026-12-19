@@ -321,7 +321,7 @@ jobs:
         with:
           dateFormat: "YYYY.0M"
           format: "%NOW%-%MICRO%"
-      - uses: step-security/action-gh-release@44319d37c8b7966bf07f89f0cbf63408141446df # v3.0.3
+      - uses: step-security/action-gh-release@0d477afe18289937f4ac480efd014aac0c3fadb8 # v3.0.5
         if: steps.prepare_files.outputs.files != ''
         with:
           tag_name: ${{ steps.version.outputs.version }}
