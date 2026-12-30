@@ -24,9 +24,10 @@ jobs:
           - ubuntu/24.04/ubuntu-minimal/noble
           - rockylinux/9/rocky-container/9
         version:
-          - 1.35.10
-          - 1.36.6
-          - 1.37.2
+          - 1.35.12
+          - 1.36.8
+          - 1.37.4
+          - 1.38.0
     steps:
       - name: Harden the runner (Audit all outbound calls)
         uses: step-security/harden-runner@2729a7c62761011636927c1fdd6ae297c79cf96c # v2.24.1
@@ -91,9 +92,10 @@ jobs:
           - ubuntu/24.04/ubuntu-minimal/noble
           - rockylinux/9/rocky-container/9
         version:
-          - 1.35.10
-          - 1.36.6
-          - 1.37.2
+          - 1.35.12
+          - 1.36.8
+          - 1.37.4
+          - 1.38.0
     permissions:
       contents: read
     steps:
